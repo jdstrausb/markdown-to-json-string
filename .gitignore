@@ -1,0 +1,43 @@
+# Source markdown files (proprietary content)
+*.md
+!README.md
+
+# Converted output files
+*.txt
+
+# Standard Python exclusions
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+*.whl
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# OS artifacts
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.pydevproject
